@@ -1,0 +1,6 @@
+# Smart Shopper - Requirements
+# All dependencies are from Python standard library.
+# No third-party packages required.
+
+# Standard library modules used:
+# - os, sys, re, json, csv, math, datetime, unittest
